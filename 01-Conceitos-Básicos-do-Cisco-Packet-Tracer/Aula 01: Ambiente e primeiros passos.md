@@ -17,7 +17,7 @@ O software é uma ferramenta educacional para ajudar a aprender conceitos fundam
 
 O Packet Tracer pode ser executado no [Linux, Microsoft Windows, macOS](https://www.netacad.com/resources/lab-downloads?courseLang=en-US). Ele permite que os usários criem tipologias de redes simuladas arrastando e soltando roteadores, switches e vários outros tipos de dispositivos de rede. ([Wikiwand](https://www.wikiwand.com/en/Packet_Tracer)).
 
-##Como obter:
+## Como obter:
 
 1. Crie uma conta gratuita na Cisco Networking Academy, em [netacad.com](https://www.netacad.com/).
 2. Inscreva-se no curso gratuito de [introdução ao Packet Tracer](https://www.netacad.com/pt/courses/getting-started-cisco-packet-tracer?courseLang=pt-BR) ou no [Curso Cisco Packet Tracer - hrbrcursis](https://www.hrbrcursos.com/courses/curso-cisco-packet-tracer/).
