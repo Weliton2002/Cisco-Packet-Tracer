@@ -5,7 +5,7 @@
 
 ### Referência de estudo
 
-[Assistir à aula no YouTube](https://www.youtube.com/watch?v=Fx2DrxyS3sM&list=PLAp37wMSBouDeR3lBP2SsEe6GC5YW2UIg&index=2)
+Assistir à [aula 01](https://www.youtube.com/watch?v=Fx2DrxyS3sM&list=PLAp37wMSBouDeR3lBP2SsEe6GC5YW2UIg&index=2) no YouTube e a [aula 02](https://www.youtube.com/watch?v=YX_3kEuPp64&list=PLAp37wMSBouDeR3lBP2SsEe6GC5YW2UIg&index=3).
 
 ### Minhas anotações
 
