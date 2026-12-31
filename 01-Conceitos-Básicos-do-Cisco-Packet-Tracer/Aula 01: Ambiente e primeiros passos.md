@@ -21,3 +21,6 @@ O Packet Tracer pode ser executado no [Linux, Microsoft Windows, macOS](https://
 
 1. Crie uma conta gratuita na Cisco Networking Academy, em [netacad.com](https://www.netacad.com/).
 2. Inscreva-se no curso gratuito de [introdução ao Packet Tracer](https://www.netacad.com/pt/courses/getting-started-cisco-packet-tracer?courseLang=pt-BR) ou no [Curso Cisco Packet Tracer - hrbrcursis](https://www.hrbrcursos.com/courses/curso-cisco-packet-tracer/).
+3. Baixe o instalador na área oficial de downloads ([Resource Hub](https://www.netacad.com/resources/lab-downloads?courseLang=en-US)).
+
+Evite sites de terceiros, que podem distribuir versões modificadas. Sobre a versão atual, encontrei números diferentes: o texto indexado da página da Cisco mostra a 9.2.0, enquanto sites de terceiros citam 9.0.0 ou 9.0.1. Confira no próprio Resource Hub ao baixar. ([netacad](https://www.netacad.com/resources/lab-downloads?courseLang=en-US))
