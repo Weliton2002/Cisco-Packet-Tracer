@@ -1,7 +1,7 @@
 
 # Fundamentos do Packet Tracer
 
-## Aula 01 - Ambiente e primeiros passos
+## Aula 01 e 02 - Ambiente e instalação
 
 ### Referência de estudo
 
